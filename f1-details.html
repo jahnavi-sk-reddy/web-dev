@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formula 1 Details</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: white;
+    }
+    header {
+      background-color: #000;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #e10600;
+    }
+    header h1 {
+      color: #e10600;
+    }
+    .tabs {
+      display: flex;
+      justify-content: center;
+      background-color: #1a1a1a;
+      border-bottom: 2px solid #333;
+      flex-wrap: wrap;
+    }
+    .tab {
+      padding: 15px 25px;
+      cursor: pointer;
+      color: white;
+      border-bottom: 3px solid transparent;
+    }
+    .tab:hover,
+    .tab.active {
+      border-color: #e10600;
+      background-color: #222;
+    }
+    .tab-content {
+      padding: 30px;
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    .drivers-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .driver-card {
+      background-color: #1c1c1c;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      width: 150px;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    }
+    .driver-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .driver-card p {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .teams-section {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .team-card {
+      background-color: #1c1c1c;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+    .team-card img {
+      width: 100%;
+      border-radius: 10px;
+      max-height: 300px;
+      object-fit: cover;
+    }
+    .team-card h3 {
+      margin-top: 15px;
+      color: #e10600;
+    }
+    .continue-btn {
+      display: block;
+      margin: 40px auto;
+      padding: 12px 24px;
+      background-color: #e10600;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .continue-btn:hover {
+      background-color: #b00000;
+    }
+    a {
+      color: #1e90ff;
+    }
+    strong {
+      color: #f5c518;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Formula 1 - Insights & Info</h1>
+  </header>
+
+  <div class="tabs">
+    <div class="tab active" data-tab="schedule">Schedule</div>
+    <div class="tab" data-tab="results">Results</div>
+    <div class="tab" data-tab="news">News</div>
+    <div class="tab" data-tab="drivers">Drivers</div>
+    <div class="tab" data-tab="teams">Teams</div>
+    <div class="tab" data-tab="fantasy">Fantasy & Gaming</div>
+    <div class="tab" data-tab="members">Members' Area</div>
+  </div>
+
+  <div id="schedule" class="tab-content active">
+    <h2>F1 Race Schedule Timeline</h2>
+    <p>Since its inception in <strong>1950</strong>, the Formula 1 World Championship has evolved into a global spectacle, showcasing high-speed drama across continents. The first race was held at <strong>Silverstone</strong>, UK, which became the cradle of motorsport.</p>
+    <p>Throughout the decades, circuits such as <strong>Monaco, Monza, Spa-Francorchamps</strong>, and <strong>Interlagos</strong> have become legendary battlegrounds. In recent years, the calendar has expanded to include futuristic tracks like <strong>Jeddah, Miami, Las Vegas</strong>, and <strong>Qatar</strong>.</p>
+    <p>The <strong>2025 season</strong> includes a record-breaking <strong>24 races</strong>, starting in <strong>Bahrain</strong> and concluding in <strong>Abu Dhabi</strong>, reflecting F1’s growing international appeal and technological progression.</p>
+  </div>
+
+  <div id="results" class="tab-content">
+    <h2>F1 Results Highlights</h2>
+    <p>Over the years, F1 has crowned champions who have become legends of the sport. The current grid includes past champions like <strong>Lewis Hamilton</strong>, <strong>Max Verstappen</strong>, and rising stars like <strong>Lando Norris</strong> and <strong>Charles Leclerc</strong>.</p>
+    <ul>
+      <li><strong>2025 British GP:</strong> Winner - Max Verstappen (Red Bull)</li>
+      <li><strong>2025 Austria GP:</strong> Winner - Lando Norris (McLaren)</li>
+      <li><strong>2025 Canada GP:</strong> Winner - George Russell (Mercedes)</li>
+      <li><strong>2025 Spain GP:</strong> Winner - Lewis Hamilton (Mercedes)</li>
+    </ul>
+    <p><strong>Max Verstappen</strong> currently leads the championship, continuing his dominance since 2021. <strong>Lewis Hamilton</strong> holds the record for the most race wins and points in F1 history.</p>
+  </div>
+
+  <div id="news" class="tab-content">
+    <h2>F1 News</h2>
+    <p>The 2025 season is shaping up to be one of the most thrilling in recent memory. <strong>Ferrari</strong> has introduced a completely redesigned car for better aerodynamic efficiency, aiming to reclaim championship glory.</p>
+    <p><strong>Red Bull Racing</strong> recently extended Max Verstappen's contract through <strong>2028</strong>, solidifying their commitment to long-term dominance. Meanwhile, <strong>Andretti</strong> and other teams are preparing to enter the sport in coming years, promising a more competitive grid.</p>
+    <p>Record-breaking global viewership and attendance stats reaffirm F1’s rapid growth, particularly in the United States with races in <strong>Miami, Austin</strong>, and <strong>Las Vegas</strong>.</p>
+  </div>
+
+  <div id="drivers" class="tab-content">
+    <h2>Meet the Drivers</h2>
+    <div class="drivers-grid">
+      <div class="driver-card">
+        <img src="./ad495d8a-e728-4986-943b-63268195b5b2.png" alt="Lewis Hamilton">
+        <p>Lewis Hamilton</p>
+      </div>
+      <div class="driver-card">
+        <img src="./75ed7315-0f1e-4c98-87f9-90b0182d8fed.png" alt="Max Verstappen">
+        <p>Max Verstappen</p>
+      </div>
+      <div class="driver-card">
+        <img src="https://i.pinimg.com/736x/6d/86/43/6d86435a969b5de0ee00c7f5f05ac5e5.jpg" alt="Charles Leclerc">
+        <p>Charles Leclerc</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="teams" class="tab-content">
+    <h2>Teams</h2>
+    <div class="teams-section">
+      <div class="team-card">
+        <img src="https://th.bing.com/th/id/R.1e0f2eea7c728d9ea83ac9337eff8f39?rik=PhV4UKAR5L944g&riu=http%3a%2f%2fimages.topgear.com.ph%2ftopgear%2fimages%2f2024%2f05%2f01%2fscuderia-ferrari-2024-miami-gp-livery-03-1714571955.jpg&ehk=Rp3HMXswG5BdAqxY4vxhuywnQgsQ9%2bCe37GqUyxGU5Y%3d&risl=&pid=ImgRaw&r=0" alt="Ferrari F1 Car">
+        <h3>Scuderia Ferrari</h3>
+        <p>Based in Maranello, Italy, Ferrari is the oldest and most successful team in Formula 1. With a rich legacy that spans more than seven decades, Ferrari boasts legendary drivers like <strong>Michael Schumacher</strong>, <strong>Niki Lauda</strong>, and <strong>Gilles Villeneuve</strong>.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://hips.hearstapps.com/autoweek/assets/s3fs-public/_56I2881.jpg?crop=1xw:0.8xh;center,top&resize=1200:*" alt="McLaren F1 Car">
+        <h3>McLaren Racing</h3>
+        <p>Founded by Bruce McLaren in 1963, McLaren is a pioneer in motorsport innovation. Based in Woking, UK, McLaren has won 8 Constructors' titles and produced champions like <strong>Ayrton Senna</strong>, <strong>Alain Prost</strong>, and <strong>Lewis Hamilton</strong>.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://i.pinimg.com/736x/2d/a3/1e/2da31e530ec844f33df29e8dca546449.jpg" alt="Red Bull Racing Car">
+        <h3>Red Bull Racing</h3>
+        <p>Red Bull Racing burst onto the F1 scene in 2005 and quickly rose to dominance with Sebastian Vettel in the early 2010s. Based in Milton Keynes, UK, the team currently leads the grid with <strong>Max Verstappen</strong> spearheading their latest era of dominance.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="fantasy" class="tab-content">
+    <h2>Fantasy & Gaming</h2>
+    <p>Formula 1 Fantasy allows fans to assemble their own dream teams and compete for points based on real race performance. Engage with the sport on a strategic level by managing budgets, transfers, and team selections throughout the season.</p>
+  </div>
+
+  <div id="members" class="tab-content">
+    <h2>F1 Members' Area</h2>
+    <p>By joining the F1 Membership program, fans gain access to exclusive interviews, behind-the-scenes content, early race previews, and special merchandise offers. It's the ultimate way to stay connected to the sport beyond race day.</p>
+  </div>
+
+  <button class="continue-btn" onclick="window.location.href='thankyou.html'">Continue to Thank You Page</button>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const contents = document.querySelectorAll('.tab-content');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById(tab.getAttribute('data-tab')).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
