@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 3001;
 // Middleware
 app.use(cors());
 app.use(bodyParser.json());
-app.use(express.static('public')); // ✅ Serve static files from "public" folder
+app.use(express.static('public')); // Optional, only if you have frontend assets here
 
 // Nodemailer Transporter
 const transporter = nodemailer.createTransport({
@@ -30,9 +30,11 @@ transporter.verify((error, success) => {
   }
 });
 
-// POST endpoint for contact form
+// POST /contact endpoint
 app.post('/contact', (req, res) => {
   const { name, email, message } = req.body;
+
+  console.log("📥 Contact form received:", name, email, message); // Helpful log
 
   if (!name || !email || !message) {
     return res.status(400).json({ message: 'All fields are required.' });
